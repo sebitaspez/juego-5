@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #583b02;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(13, 40px);
+  grid-template-rows: repeat(11, 40px);
+  gap: 1px;
+  justify-content: center;
+  margin: 0 auto;
+  background: rgb(7, 97, 10);
+  padding: 5px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  background: rgb(4, 79, 4);
+  position: relative;
+}
+
+.cell.white {
+  background: white;
+}
+
+.cell input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.cell input:focus {
+  outline: none;
+  background: #e0f7fa;
+}
+
+.cell .number {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+#revisar {
+  margin-top:20px;
+  padding:10px 25px;
+  font-size:16px;
+  font-weight:bold;
+  color:white;
+  background-color:#1e88e5;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#revisar:hover {
+  background-color:#1565c0;
+  transform:scale(1.05);
+}
+
+#revisar:active {
+  transform:scale(0.95);
+}
